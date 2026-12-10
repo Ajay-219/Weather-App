@@ -1,0 +1,161 @@
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    background: linear-gradient(135deg, #0f172a, #2563a0);
+    font-family: Arial, sans-serif;
+    color: white;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+/*Main Weather card*/
+.weather-card {
+    width: 100%;
+    max-width: 550px;
+    padding: 25px;
+    background: rgba(255, 255, 255, 0.08);
+    border-radius: 20px;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);
+}
+
+/*Heading*/
+h1 {
+    font-size : 24px;
+    margin : 0 0 24px;
+    text-align: center;
+}
+
+/*search Form*/
+
+form{
+    display: flex;
+    gap : 10px;
+}
+
+/*Input and Button*/
+input, button {
+    padding: 13px;
+    border-radius: 10px;
+    font : inherit;
+}
+
+input {
+    flex : 1;
+    min-width : 0;
+    background: #ffffff15;
+    border : 1px solid #ffffff50;
+    color : white;
+}
+
+input::placeholder {
+    color : #dbeafe;
+}
+
+button {
+    background: #dbeafe;
+    border : 0;
+    color : #17365d;
+    cursor : pointer;
+    font-weight : bold;
+}
+
+button:disabled{
+    opacity : 0.6;
+    cursor : wait;
+}
+
+/*Current Weather*/
+.current{
+    text-align : center;
+    padding : 10px 0 20px;
+}
+
+.weather-icon {
+    font-size : 76px;
+}
+
+.temperature {
+    font-size : 68px;
+    font-weight : bold;
+}
+
+.current p{
+    margin : 8px 0;
+}
+
+/*Grid Layout*/
+.details, .forecast {
+    display : grid;
+    gap : 8px;
+    text-align : center;
+}
+
+/*Three Weather Details Columns*/
+.details {
+    grid-template-columns : repeat(3, 1fr);
+}
+
+/*Five Forecast Columns*/
+.forecast {
+    grid-template-columns : repeat(5, 1fr);
+}
+
+/*Individual Weather Card*/
+.details > div, .forecast > div {
+    padding : 14px 5px;
+    border-radius : 12px;
+    background: #ffffff15;
+    font-size : 13px;
+}
+
+strong {
+    display : block;
+    font-size : 17px;
+    margin : 9px 0;
+}
+
+.day-icon {
+    font-size : 28px;
+    margin : 10px 0;
+}
+
+/*Footer*/
+footer {
+    text-align : center;
+    margin-top : 24px;
+    font-size : 12px;
+    color : #dbeafe;
+}
+
+a{
+    color : inherit;
+}
+
+#status{
+    font-size : 14px;
+}
+
+/*Responsive Design*/
+@media (max-width: 420px) {
+    body {
+        padding : 12px;
+    }
+
+    .weather-card {
+        padding : 16px;
+    }
+
+    .details strong{
+        font-size : 14px;
+    }
+
+    .forecast {
+        gap : 4px;
+    }
+}
